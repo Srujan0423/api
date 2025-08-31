@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Parallel-class" parallel="classes" thread-count="2">
+    <test name="LoginTests">
+        <classes>
+            <class name="com.gss.ex05_TestngExamples.parallel.class_level.chrome"/>
+            <class name="com.gss.ex05_TestngExamples.parallel.class_level.firefox"/>
+
+
+        </classes>
+    </test>
+</suite>

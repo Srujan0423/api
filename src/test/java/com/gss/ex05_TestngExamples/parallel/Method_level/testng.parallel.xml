@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Parallel-Method" parallel="methods" thread-count="2">
+    <test name="LoginTests">
+        <classes>
+            <class name="com.gss.ex05_TestngExamples.parallel.Method_level.LoginTest">
+
+            </class>
+        </classes>
+    </test>
+</suite>
